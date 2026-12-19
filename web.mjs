@@ -10603,7 +10603,7 @@ var $;
 (function ($) {
     $.$hyoo_sync_masters = [
         `sync.hyoo.ru`,
-        //`sync-pmzz.onrender.com`,
+        `cmyser-ru-sync.91.188.212.151.ip.giper.dev`,
     ];
 })($ || ($ = {}));
 
