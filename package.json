@@ -1,6 +1,6 @@
 {
   "name": "hyoo_js_perf",
-  "version": "0.0.1",
+  "version": "0.0.20261221164608",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,11 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*",
+    "fake-indexeddb": "*"
+  },
   "keywords": [
     "$hyoo_js_perf",
     "$hyoo_js",
@@ -350,10 +355,5 @@
     "$mol_dom_parse",
     "$mol_wait_rest",
     "$mol_after_work"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*",
-    "fake-indexeddb": "*"
-  }
+  ]
 }
