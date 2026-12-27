@@ -1,6 +1,6 @@
 {
   "name": "hyoo_js_perf",
-  "version": "0.0.20261226140236",
+  "version": "0.0.20261227142136",
   "exports": {
     "node": {
       "import": "./node.mjs",
